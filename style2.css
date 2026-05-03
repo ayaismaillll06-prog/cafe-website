@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.login-page {
+  height: 100vh;
+  background: url("espresso-surrounded-by-scattered-coffee-beans-dark-surface 1.png") no-repeat center center;
+  background-size: cover;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login{
+  background: #E2D9C8;
+  padding: 50px;
+  width: 400px;
+  border-radius: 20px;
+  text-align: center;
+  animation: fade 2s ease;
+}
+
+.login h2 {
+  font-size: 2.2rem;
+  color: #2A0000;
+  margin-bottom: 10px;
+}
+
+.login p {
+  color: #30261C;
+  margin-bottom: 25px;
+}
+
+.login input {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 30px;
+  border: none;
+  font-size: 1rem;
+}
+
+.login button {
+  width: 100%;
+  padding: 14px;
+  background: #2A0000;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  margin-top: 15px;
+}
+
+.login button:hover {
+  background: #a10404;
+}
+
+.line {
+  display: block;
+  height: 1px;
+  background: #b5a28a;
+  margin: 25px 0;
+}
+
+.text a {
+  color: #a10404;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.text a:hover {
+  text-decoration: underline;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
